@@ -65,6 +65,7 @@ public class GameOfFifteenBoard
 
   static void DrawNumberedTile(Graphics graphics, string text, int x, int y, int w)
   {
+    if (text == "0") text = "";
     DrawRectangle(graphics, text, x, y, w);
     DrawString(graphics, text, x, y, w);
   }
